@@ -1,7 +1,7 @@
 <div align="center">
   
 # ⭒.˳⁺⁎˚ ꒰ఎ (Hello there! Welcome to my profile!) ໒꒱ ˚⁎⁺˳.⭒ <br>
-#####  -͟͟͞☆ I'm Ally, a year twelve student from Australia ᓚᘏᗢ<br>
+#####  -͟͟͞☆ I'm Ally ᓚᘏᗢ<br>
 </div>
 
 A few things about me:<br>
